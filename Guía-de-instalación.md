@@ -1,0 +1,1 @@
+# Cómo instalar la aplicación
