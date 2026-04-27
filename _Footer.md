@@ -1,0 +1,1 @@
+© AntiCape Corp 2026
