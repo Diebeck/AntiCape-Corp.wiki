@@ -4,4 +4,4 @@
 - [[Guía de instalación]]
 - [[Manual de Usuario]]
 - [[Tecnologías utilizadas]]
-- [[Archivos más importantes]]
+- [[Archivos importantes]]
