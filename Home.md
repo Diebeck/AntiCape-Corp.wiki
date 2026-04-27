@@ -8,5 +8,5 @@ Debajo tienes las páginas más importantes.
 - [[Guía de instalación]]
 - [[Manual de Usuario]]
 - [[Tecnologías utilizadas]]
-- [[Archivos más importantes]]
+- [[Archivos importantes]]
 
