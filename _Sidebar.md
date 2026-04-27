@@ -1,5 +1,5 @@
-1. [[Home]]
-1. [[Manual de Usuario]]
-*  > [[Crear Clientes]]
-*  > [[Reservar Cita]]
-1. Guia de instalación
+### [[Home]]
+- [[Guía de instalación]]
+- [[Manual de Usuario]]
+- [[Tecnologías utilizadas]]
+- [[Archivos más importantes]]
