@@ -33,3 +33,5 @@ Después, se puede iniciar el programa ejecutando la clase `Main.java` dentro de
 La pantalla de inicio ahora se debería ver.
 
 <img height="300" src="https://github.com/user-attachments/assets/e49f613e-ea75-461d-a9cb-694e7eea7c72" />
+
+Ahora que lo tienes instalado, aquí tienes el [[Manual de Usuario]]
