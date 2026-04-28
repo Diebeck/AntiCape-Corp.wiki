@@ -1,7 +1,5 @@
 Los archivos PDF o PNG van acompañados de sus "proyectos" (los archivos editables desde donde se exportaron, e.g. ".docx", ".drawio"...) en la misma carpeta.
 
-Los archivos "creacion.txt" están ahí para que la estructura de las carpetas se pueda subir a Github.
-
 - [Memoria](Documentacion/Proyecto/Memoria_proyecto_integrador.pdf)
 - [Diagrama de Gantt](Documentacion/Tecnica/Diagramas/gantt.pdf)
 - BBDD
