@@ -1,1 +1,8 @@
-Índice
+- [[Estructura de la aplicación]]
+- [[Como iniciar sesión]]
+- [[Como crear una cita]]
+- [[Como añadir un cliente]]
+- [[Como añadir un empleado]]
+- [[Como añadir un taller]]
+- [[Como modificar un elemento]]
+- [[Como eliminar un elemento]]
