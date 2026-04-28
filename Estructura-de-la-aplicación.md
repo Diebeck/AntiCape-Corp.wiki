@@ -40,9 +40,9 @@ Tiene un listado de las próximas citas y la ocupación de los talleres.
 
 <img height="300" src="https://github.com/user-attachments/assets/5232d34c-ee10-4170-ab04-efa534965135" />
 
-Al presionar alguna de las opciones en el panel de navegación, se mostrara el panel informativo de la opcion elegida, respectivamente.
+Al presionar alguna de las opciones en el panel de navegación, se mostrara el panel informativo de la opción elegida, respectivamente.
 
-Contiene un listado de cada registro en la categoria.
+Contiene un listado con cada registro en la categoría.
 
 Arriba a la derecha hay opciones de creación, modificación y borrado.
 
