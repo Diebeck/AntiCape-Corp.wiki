@@ -1,4 +1,4 @@
-<img width="1415" height="697" alt="image" src="https://github.com/user-attachments/assets/097267e5-fd27-4cf7-a3f7-48c2cca4fe6e" />
+<img height="300" src="https://github.com/user-attachments/assets/097267e5-fd27-4cf7-a3f7-48c2cca4fe6e" />
 
 En el panel de Login, hay dos areas para introducir texto, una para el usuario, y otra para la contraseña.
 
