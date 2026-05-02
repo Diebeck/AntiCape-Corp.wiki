@@ -1,6 +1,8 @@
-<img height="100" src="https://github.com/user-attachments/assets/2b21b1a6-56c3-45c1-8af8-a94511952a3b" />
-
 Para crear una cita, primero dirigirse al apartado de Citas haciendo clic en el botón de navegación "Citas".
+
+Después, hacer clic sobre "Crear".
+
+<img height="100" src="https://github.com/user-attachments/assets/2b21b1a6-56c3-45c1-8af8-a94511952a3b" />
 
 <img height="300" src="https://github.com/user-attachments/assets/e431eea4-16c3-4f70-be87-e2a5a6dfd188" />
 
