@@ -48,9 +48,9 @@ Arriba a la derecha hay opciones de creación, modificación y borrado.
 
 ## Paneles de creación
 
-<img height="100"src="https://github.com/user-attachments/assets/5092271a-4faf-465f-a860-8e14d5f114a5" />
-<img height="100" src="https://github.com/user-attachments/assets/91ac3eff-7693-4c6b-bdfa-4e249b79a424" />
-<img height="100" src="https://github.com/user-attachments/assets/eda015e1-b047-4fdb-b6d0-64765fbff635" />
-<img height="100" src="https://github.com/user-attachments/assets/ac922efe-6e50-41d6-b33e-9e690cdb2c17" />
+<img height="200" src="https://github.com/user-attachments/assets/5092271a-4faf-465f-a860-8e14d5f114a5" />
+<img height="200" src="https://github.com/user-attachments/assets/91ac3eff-7693-4c6b-bdfa-4e249b79a424" />
+<img height="200" src="https://github.com/user-attachments/assets/eda015e1-b047-4fdb-b6d0-64765fbff635" />
+<img height="200" src="https://github.com/user-attachments/assets/ac922efe-6e50-41d6-b33e-9e690cdb2c17" />
 
 Para cada categoria hay un panel de creación, en el cual se pueden crear nuevos items rellenando sus datos.
